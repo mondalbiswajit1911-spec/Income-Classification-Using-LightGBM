@@ -13,7 +13,7 @@ Predict whether an individual's annual income exceeds $50K using the U.S. Census
 Age, Workclass, fnlwgt, Education, Education-Num, Marital Status, Occupation, Relationship, Sex, Capital Gain, Capital Loss, Hours per week, Country.
 
 ## Approach
-1. Replace `?` with NaN and drop rows with missing values → 24,129 training / 6,033 test rows.
+1. Replace `?` with NaN and drop rows with missing values → 24,129 training / 6,033 test rows .
 2. Label-encode categorical columns.
 3. Stratified 80/20 train/test split (random_state=42).
 4. Train `LGBMClassifier` (500 estimators, lr=0.05, early stopping 50 rounds) → best iteration 179.
